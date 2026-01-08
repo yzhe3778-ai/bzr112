@@ -2,7 +2,7 @@ import { ThemeStyle, CommentData } from "../types";
 
 // 本地开发时使用直接调用，生产环境通过 API 路由
 const isDev = import.meta.env.DEV;
-const DEEPSEEK_API_KEY = "sk-48719e0bcab64462b6d14b0ff70f4700";
+const DEEPSEEK_API_KEY = import.meta.env.VITE_DEEPSEEK_API_KEY || "your-api-key-here";
 const DEEPSEEK_API_URL = "https://api.deepseek.com/chat/completions";
 
 export const generateComment = async (
